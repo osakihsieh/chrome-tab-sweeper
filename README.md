@@ -36,3 +36,5 @@ The skill runs **automatically** after any Chrome MCP operation. You can also tr
 ## License
 
 [MIT](LICENSE)
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/X8X71X3CIM)

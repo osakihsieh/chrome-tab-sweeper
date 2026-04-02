@@ -36,3 +36,5 @@ npx skills add osakihsieh/chrome-tab-sweeper
 ## 许可证
 
 [MIT](LICENSE)
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/X8X71X3CIM)
